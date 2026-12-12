@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Tharick | Python Backend Developer</title>
+<meta name="description" content="Mohamed Tharick, Python Backend Developer with 2 years of experience in Python, Django, REST APIs, databases, Kafka and AWS.">
+<style>
+:root{--bg:#f3f6fb;--surface:#fff;--ink:#122033;--muted:#5c6b7d;--line:#dce4ee;--accent:#3563f6;--accent2:#13a889;--hero:#091525}
+:root[data-theme="dark"]{--bg:#0d1724;--surface:#142235;--ink:#e9f0f8;--muted:#a6b5c6;--line:#293b50;--accent:#86a2ff;--accent2:#4dd6b2;--hero:#07111e}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:rgba(7,17,30,.94);backdrop-filter:blur(10px);color:#edf3fb}
+nav .wrap{height:64px;display:flex;align-items:center;gap:22px}
+nav strong{font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-size:14px;opacity:.85}
+nav a:hover{opacity:1;color:#9db4ff}
+nav button{background:transparent;color:inherit;border:1px solid #40516a;border-radius:9px;padding:7px 12px;cursor:pointer}
+.hero{background:radial-gradient(55% 90% at 85% 5%,#1d3d78,transparent 70%),var(--hero);color:#eef4fc;padding:90px 0 112px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;color:#a8c0dc;border:1px solid #354b66;border-radius:30px;padding:5px 14px;font-size:13px;margin-bottom:20px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.025em}
+h1{font-size:clamp(40px,6vw,68px);max-width:720px}
+h1 span{background:linear-gradient(90deg,#88a4ff,#45d7b5);background-clip:text;color:transparent}
+.lead{font-size:19px;color:#bdcad9;max-width:610px;margin:22px 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;border:1px solid #8193aa;border-radius:10px;padding:11px 18px;font-weight:600}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:white}
+.terminal{background:#08111d;border:1px solid #263c55;border-radius:15px;overflow:hidden;box-shadow:0 24px 60px #0006;font:13px/1.9 ui-monospace,monospace}
+.terminal .bar{padding:10px 14px;background:#122238;color:#91a6bf}
+.terminal pre{padding:20px;color:#c8d8e9;white-space:pre-wrap}
+.ok{color:#54d8b3}.cmd{color:#fff}.dim{color:#7990aa}
+main{padding-bottom:30px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:15px;overflow:hidden;margin-top:-48px;position:relative}
+.stat{background:var(--surface);padding:20px}
+.stat b{display:block;color:var(--accent);font-size:27px}
+.stat span{font-size:14px;color:var(--muted)}
+section{padding:76px 0 0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.sub{color:var(--muted);max-width:680px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:23px}
+.card h3{font-size:20px;margin:7px 0 10px}
+.card p{color:var(--muted)}
+.kicker{font:12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em;color:var(--accent2)}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}
+.tags span{border:1px solid var(--line);border-radius:20px;padding:3px 10px;color:var(--muted);font-size:12px}
+.timeline{border-left:2px solid var(--line);margin-left:8px}
+.role{padding:0 0 28px 25px;position:relative}
+.role:before{content:"";position:absolute;left:-8px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.role .meta{color:var(--muted);font-size:14px;margin:4px 0 8px}
+.contact{margin-top:75px;padding:42px;border-radius:18px;background:var(--hero);color:#edf4fc}
+.contact p{color:#b9c8d9;margin:12px 0 22px}
+.contact a{margin-right:8px;margin-bottom:8px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px}
+@media(max-width:850px){nav a.navlink{display:none}.hero-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.wrap{padding:0 17px}.hero{padding:65px 0 82px}.stats{grid-template-columns:1fr 1fr}.stat{padding:15px}.contact{padding:27px 20px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<strong>Mohamed Tharick</strong>
+<a class="navlink" href="#about">About</a><a class="navlink" href="#skills">Skills</a><a class="navlink" href="#experience">Experience</a><a class="navlink" href="#projects">Projects</a><a class="navlink" href="#education">Education</a>
+<button id="theme" type="button">Toggle theme</button><a class="btn primary" href="#contact">Contact</a>
+</div></nav>
+<header class="hero"><div class="wrap hero-grid">
+<div>
+<div class="eyebrow">Python Backend Developer · India</div>
+<h1>I build reliable <span>backend solutions</span></h1>
+<p class="lead">Python Backend Developer with 2 years of professional experience in backend development, REST APIs, database management, Kafka integration and automation.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn" href="https://github.com/tharick2315" target="_blank" rel="noopener">GitHub profile</a></div>
+</div>
+<div class="terminal"><div class="bar">tharick@developer: ~/backend</div><pre><span class="dim"># backend developer profile</span>
+<span class="cmd">$ python profile.py</span>
+<span class="ok">✓ Python · Django</span>
+<span class="ok">✓ REST API development</span>
+<span class="ok">✓ SQL · MongoDB</span>
+<span class="ok">✓ Kafka · AWS Boto</span>
+<span class="ok">✓ Automation scripts</span>
+<span class="dim"># building practical solutions</span></pre></div>
+</div></header>
+<main class="wrap">
+<div class="stats">
+<div class="stat"><b>2 Years</b><span>Professional experience</span></div>
+<div class="stat"><b>Python</b><span>Primary programming language</span></div>
+<div class="stat"><b>B.E.</b><span>ECE · 2019</span></div>
+<div class="stat"><b>India</b><span>Open to remote opportunities</span></div>
+</div>
+<section id="about">
+<h2>About me</h2>
+<p class="sub">I am a Python Backend Developer with experience building backend functionality, developing APIs, working with databases and integrating services. I enjoy solving practical engineering problems and writing maintainable code.</p>
+<div class="grid">
+<article class="card"><div class="kicker">Career focus</div><h3>Backend engineering</h3><p>Python and Django backend development, REST API implementation, integrations and automation.</p></article>
+<article class="card"><div class="kicker">Current goal</div><h3>Remote opportunities</h3><p>Seeking Python Backend Developer or Backend Developer roles in India. Preferred compensation: ₹5–7 LPA.</p></article>
+</div>
+</section>
+<section id="skills">
+<h2>Technical skills</h2><p class="sub">Technologies and tools based on the experience and learning details shared.</p>
+<div class="grid">
+<article class="card"><div class="kicker">Programming & framework</div><h3>Backend development</h3><div class="tags"><span>Python</span><span>Django</span><span>REST APIs</span></div></article>
+<article class="card"><div class="kicker">Data & storage</div><h3>Databases</h3><div class="tags"><span>SQL</span><span>MySQL</span><span>MongoDB</span></div></article>
+<article class="card"><div class="kicker">Integration & cloud</div><h3>Services</h3><div class="tags"><span>Apache Kafka</span><span>AWS Boto</span><span>urllib</span></div></article>
+<article class="card"><div class="kicker">Engineering practices</div><h3>Automation</h3><div class="tags"><span>Automation scripts</span><span>Email notifications</span><span>Port monitoring scripts</span></div></article>
+</div>
+</section>
+<section id="experience">
+<h2>Experience</h2><p class="sub">Professional experience shared for this portfolio.</p>
+<div class="timeline">
+<div class="role"><h3>Python Backend Developer</h3><div class="meta">Kuya Technologies · 2 years</div><p class="sub">Worked on Python backend development, API development, database management, Kafka integration, port-listening scripts, automated email functionality and AWS-related integrations using Boto and urllib.</p></div>
+</div>
+</section>
+<section id="projects">
+<h2>Selected work areas</h2><p class="sub">These are experience-based work summaries, not claims of separately published projects. We can replace or expand them with your actual project names and details.</p>
+<div class="grid">
+<article class="card"><div class="kicker">Backend development</div><h3>Python & Django backend</h3><p>Backend application development using Python and Django, implementing application logic and supporting API-driven functionality.</p><div class="tags"><span>Python</span><span>Django</span><span>Backend</span></div></article>
+<article class="card"><div class="kicker">API integration</div><h3>REST API development</h3><p>Development and integration of APIs to support communication between application components and external services.</p><div class="tags"><span>REST API</span><span>Python</span></div></article>
+<article class="card"><div class="kicker">Messaging</div><h3>Kafka integration</h3><p>Professional experience working with Kafka as part of backend application and integration workflows.</p><div class="tags"><span>Apache Kafka</span><span>Backend systems</span></div></article>
+<article class="card"><div class="kicker">Automation</div><h3>Email automation</h3><p>Implemented automated email-sending functionality and supporting scripts to reduce manual operational steps.</p><div class="tags"><span>Python</span><span>Automation</span><span>Email</span></div></article>
+<article class="card"><div class="kicker">Cloud integration</div><h3>AWS service integration</h3><p>Worked with Boto and Python utilities such as urllib for AWS-related backend integration tasks.</p><div class="tags"><span>AWS</span><span>Boto</span><span>urllib</span></div></article>
+<article class="card"><div class="kicker">Database</div><h3>Database management</h3><p>Worked with relational and NoSQL database technologies as part of backend application development.</p><div class="tags"><span>SQL</span><span>MySQL</span><span>MongoDB</span></div></article>
+</div>
+</section>
+<section id="education">
+<h2>Education</h2><div class="card"><div class="kicker">2019 · Completed</div><h3>Bachelor of Engineering (B.E.)</h3><p>Electronics and Communication Engineering (ECE)</p><p style="margin-top:8px;color:var(--muted)">Renganayagi Varatharaj College of Engineering</p></div>
+</section>
+<section id="learning">
+<h2>Continuous learning</h2><p class="sub">Currently developing knowledge in Data Engineering, including Hadoop HDFS, and exploring related data technologies.</p>
+<div class="tags"><span>Hadoop HDFS</span><span>Data Engineering</span><span>Snowflake – learning</span><span>ETL – learning</span></div>
+</section>
+<section id="contact"><div class="contact">
+<h2>Let’s connect</h2><p>I am interested in Python Backend Developer and Backend Developer opportunities, especially remote roles in India.</p>
+<a class="btn primary" href="https://github.com/tharick2315" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/mohamed-tharick-0586b01bb/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="mailto:mdtharick23@gmail.com">mdtharick23@gmail.com</a>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Mohamed Tharick · Python Backend Developer</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const root=document.documentElement;
+document.getElementById('theme').addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark'});
+</script>
+</body></html>
