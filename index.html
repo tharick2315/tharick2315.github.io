@@ -61,6 +61,28 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px}
 
 .hover-highlight{display:inline-block;border-radius:6px;padding:1px 4px;margin:-1px -4px;transition:background .22s ease,color .22s ease,box-shadow .22s ease,transform .22s ease;cursor:default}
 .hover-highlight:hover{background:var(--accent);color:#fff;box-shadow:0 4px 14px color-mix(in srgb,var(--accent) 30%,transparent);transform:translateY(-1px)}
+
+/* Professional interaction layer: visual-only; portfolio content remains unchanged */
+:root{--motion:cubic-bezier(.2,.75,.25,1)}
+.card{position:relative;isolation:isolate;transition:transform .28s var(--motion),box-shadow .28s var(--motion),border-color .28s var(--motion)}
+.card:before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,transparent 15%,color-mix(in srgb,var(--accent) 65%,transparent),color-mix(in srgb,var(--accent2) 55%,transparent));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .28s var(--motion);pointer-events:none;z-index:-1}
+.card:hover{transform:translateY(-5px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line));box-shadow:0 16px 34px color-mix(in srgb,var(--ink) 12%,transparent)}
+.card:hover:before{opacity:1}
+.btn{transition:transform .22s var(--motion),box-shadow .22s var(--motion),background .22s ease,border-color .22s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0002}
+.btn.primary:hover{filter:brightness(1.08)}
+nav a{transition:color .2s ease,opacity .2s ease}
+.tags span{transition:transform .2s ease,border-color .2s ease,color .2s ease,background .2s ease}
+.tags span:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--accent);background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
+.stat{transition:background .22s ease,transform .22s ease}
+.stat:hover{background:color-mix(in srgb,var(--accent) 6%,var(--surface))}
+.eyebrow{transition:border-color .25s ease,box-shadow .25s ease}
+.eyebrow:hover{border-color:var(--accent2);box-shadow:0 0 18px color-mix(in srgb,var(--accent2) 18%,transparent)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s var(--motion),transform .65s var(--motion)}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(hover:none){.card:hover,.btn:hover,.tags span:hover,.stat:hover{transform:none;box-shadow:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
 </style>
 </head>
 <body>
@@ -144,6 +166,19 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px}
 <footer><div class="wrap">© <span id="year"></span> Mohamed Tharick · Python Backend Developer</div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+
+// Subtle section/card entrance animation; no text or data is modified.
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+  const revealTargets=document.querySelectorAll('section, .stats, .card, .role, .contact');
+  revealTargets.forEach(el=>el.classList.add('reveal'));
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}});
+  },{threshold:0.12});
+  revealTargets.forEach(el=>observer.observe(el));
+}else{
+  document.querySelectorAll('section, .stats, .card, .role, .contact').forEach(el=>el.classList.add('is-visible'));
+}
+
 const root=document.documentElement;
 document.getElementById('theme').addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark'});
 </script>
